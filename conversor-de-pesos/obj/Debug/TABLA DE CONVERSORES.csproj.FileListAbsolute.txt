@@ -1,0 +1,10 @@
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA_DE_CONVERSORES.Form1.resources
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA_DE_CONVERSORES.Properties.Resources.resources
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA DE CONVERSORES.csproj.GenerateResource.cache
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA DE CONVERSORES.csproj.CoreCompileInputs.cache
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES.exe.config
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA DE CONVERSORES.exe
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA DE CONVERSORES.pdb
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES.exe
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES.pdb
+C:\Users\steve\source\repos\programaci-n2026\TABLA DE CONVERSORES\TABLA DE CONVERSORES\obj\Debug\TABLA DE CONVERSORES.csproj.AssemblyReference.cache
