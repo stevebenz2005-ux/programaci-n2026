@@ -1,0 +1,10 @@
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\bin\Debug\CONSUMO DE AGUA.exe.config
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\bin\Debug\CONSUMO DE AGUA.exe
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\bin\Debug\CONSUMO DE AGUA.pdb
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO DE AGUA.csproj.AssemblyReference.cache
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO_DE_AGUA.Form1.resources
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO_DE_AGUA.Properties.Resources.resources
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO DE AGUA.csproj.GenerateResource.cache
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO DE AGUA.csproj.CoreCompileInputs.cache
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO DE AGUA.exe
+C:\Users\steve\source\repos\programaci-n2026\CONSUMO DE AGUA\CONSUMO DE AGUA\obj\Debug\CONSUMO DE AGUA.pdb
