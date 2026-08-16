@@ -1,0 +1,10 @@
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR UNIVERSAL.csproj.AssemblyReference.cache
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR_UNIVERSAL.Form1.resources
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR_UNIVERSAL.Properties.Resources.resources
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR UNIVERSAL.csproj.GenerateResource.cache
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR UNIVERSAL.csproj.CoreCompileInputs.cache
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\bin\Debug\CONVERSOR UNIVERSAL.exe.config
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\bin\Debug\CONVERSOR UNIVERSAL.exe
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\bin\Debug\CONVERSOR UNIVERSAL.pdb
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR UNIVERSAL.exe
+C:\Users\steve\source\repos\programaci-n2026\CONVERSOR UNIVERSAL\CONVERSOR UNIVERSAL\obj\Debug\CONVERSOR UNIVERSAL.pdb
