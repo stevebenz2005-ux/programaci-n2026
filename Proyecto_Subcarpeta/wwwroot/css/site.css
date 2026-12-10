@@ -1,0 +1,5 @@
+﻿.card-hover { transition: transform .2s ease, box-shadow .2s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(15, 23, 42, .10) !important; }
+.navbar-nav .nav-link { transition: background-color .15s ease; }
+.navbar-nav .nav-link:hover { background-color: rgba(255, 255, 255, .14); }
+.table { background-color: #fff; border-radius: .5rem; overflow: hidden; }
